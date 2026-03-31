@@ -1,0 +1,9 @@
+# Bỏ qua thư mục chứa thư viện nặng
+node_modules/
+
+# Bỏ qua file báo cáo được sinh ra tự động để tránh rác repo
+accessibility-report.json
+
+# Bỏ qua các file log của hệ điều hành
+.DS_Store
+npm-debug.log
